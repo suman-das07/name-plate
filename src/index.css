@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+body{
+  background: linear-gradient(180deg,rgb(46, 46, 46), rgb(121, 121, 121));
+}
+.playfair-display {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@keyframes float-up {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+}
